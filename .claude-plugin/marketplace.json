@@ -1,0 +1,25 @@
+{
+  "name": "vstack",
+  "description": "Claude Code plugins for outreach, AI video and agent engineering, each with its own evals.",
+  "owner": {
+    "name": "Vivekananda Sai Tammina",
+    "url": "https://github.com/thekernelkiller"
+  },
+  "plugins": [
+    {
+      "name": "outreach",
+      "source": "./plugins/outreach",
+      "description": "Cold outreach that starts with the right people: list building, researched emails written by parallel subagents, rule checks, and your approval before anything is sent."
+    },
+    {
+      "name": "video",
+      "source": "./plugins/video",
+      "description": "Direct, generate, edit and review short AI films. Checks every prompt for known failure causes before you pay for a take."
+    },
+    {
+      "name": "agent-engineering",
+      "source": "./plugins/agent-engineering",
+      "description": "Design and audit AI agents: loop, tools, context, prompts and safety."
+    }
+  ]
+}

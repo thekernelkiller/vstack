@@ -1,0 +1,18 @@
+{
+  "name": "agent-engineering",
+  "version": "0.1.0",
+  "description": "Design and audit AI agents: loop, tools, context, prompts and safety.",
+  "author": {
+    "name": "Vivekananda Sai Tammina",
+    "url": "https://github.com/thekernelkiller"
+  },
+  "homepage": "https://github.com/thekernelkiller/vstack",
+  "repository": "https://github.com/thekernelkiller/vstack",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "architecture",
+    "audit",
+    "evals"
+  ]
+}

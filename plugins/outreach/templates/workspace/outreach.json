@@ -1,0 +1,12 @@
+{
+  "company": "",
+  "icps": [],
+  "email_status": {
+    "column": "Email status",
+    "send": ["valid"],
+    "never": ["valid-risky", "catch-all", "invalid", "unknown"]
+  },
+  "list": {"google_sheet": ""},
+  "writer": {"model": "haiku", "batch_size": 10, "max_words": 75, "subject_words": [2, 4]},
+  "sending": {"tool": "", "inboxes": 0, "per_inbox_per_day": 0, "timezone": "", "hours": "", "campaigns": {}}
+}

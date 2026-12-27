@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{OUR_NAME}} x {{THEIR_NAME}}</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --ink:#1d1d1b; --muted:#5e5b55; --line:#e2ddd3; --accent:{{ACCENT}}; --bg:{{BACKGROUND}}; --card:#ffffff; }
+  html, body { background:var(--bg); }
+  body { font-family: Inter, -apple-system, Helvetica, Arial, sans-serif; color:var(--ink);
+         width:210mm; height:297mm; padding:14mm 18mm 12mm; font-size:10pt; line-height:1.45;
+         display:flex; flex-direction:column;
+         -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  header { display:flex; justify-content:space-between; align-items:baseline;
+           border-bottom:3px solid var(--accent); padding-bottom:5mm; }
+  .brand { font-weight:700; font-size:13pt; }
+  .for { color:var(--muted); font-size:9.5pt; }
+  h1 { font-size:20pt; line-height:1.25; font-weight:700; margin:6mm 0 2.5mm; }
+  .lede { color:var(--muted); font-size:10.5pt; max-width:165mm; }
+  h2 { font-size:10.5pt; font-weight:700; margin:5mm 0 2.5mm; display:flex; align-items:center; gap:2.5mm; }
+  h2::before { content:""; width:5mm; height:1.2mm; background:var(--accent); border-radius:1mm; }
+  .about { background:var(--card); border-left:3px solid var(--accent); padding:3.5mm 5mm; border-radius:0 2mm 2mm 0; }
+  .steps { display:grid; grid-template-columns:1fr 1fr; gap:3.5mm; }
+  .step { background:var(--card); border-radius:3mm; padding:3.5mm 4mm; }
+  .num { display:inline-block; width:6.5mm; height:6.5mm; border-radius:50%; background:var(--accent);
+         font-size:9pt; font-weight:700; text-align:center; line-height:6.5mm; margin-bottom:1.5mm; }
+  .step h3 { font-size:11pt; font-weight:600; margin-bottom:1mm; }
+  .step p { color:var(--muted); font-size:9pt; }
+  .note { font-size:9.5pt; color:var(--muted); margin-top:2.5mm; }
+  .clients { display:grid; grid-template-columns:1fr 1fr; gap:2.5mm 6mm; margin-bottom:6mm; }
+  .client b { font-weight:600; }
+  .client span { color:var(--muted); font-size:9.5pt; display:block; }
+  .next { margin-top:auto; margin-bottom:0;  border-top:1px solid var(--line); padding-top:4mm; margin-top:auto;
+          display:flex; justify-content:space-between; align-items:flex-end; gap:8mm; }
+  .next p { max-width:115mm; }
+  .contact { text-align:right; font-size:9.5pt; color:var(--muted); white-space:nowrap; }
+  .contact b { color:var(--ink); }
+</style>
+</head>
+<body>
+  <header>
+    <div class="brand">{{OUR_NAME}}</div>
+    <div class="for">Prepared for {{THEIR_NAME}}</div>
+  </header>
+
+  <h1>{{HEADLINE: their outcome, in plain words}}</h1>
+  <p class="lede">{{LEDE: two or three real things about them, then "This note sets out what we would do."}}</p>
+
+  <h2>About {{OUR_NAME}}</h2>
+  <div class="about">{{ABOUT: three sentences, with named clients}}</div>
+
+  <h2>What we would do for {{THEIR_SHORT_NAME}}</h2>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><h3>{{STEP 1 TITLE}}</h3><p>{{STEP 1}}</p></div>
+    <div class="step"><div class="num">2</div><h3>{{STEP 2 TITLE}}</h3><p>{{STEP 2}}</p></div>
+    <div class="step"><div class="num">3</div><h3>{{STEP 3 TITLE}}</h3><p>{{STEP 3}}</p></div>
+    <div class="step"><div class="num">4</div><h3>{{STEP 4 TITLE}}</h3><p>{{STEP 4}}</p></div>
+  </div>
+  <p class="note">{{NOTE: works with the systems you already use; your team keeps working the way it does now.}}</p>
+
+  <h2>{{PROOF HEADING}}</h2>
+  <div class="clients">
+    <div class="client"><b>{{CLIENT, CITY}}</b><span>{{one line from clients.md}}</span></div>
+    <div class="client"><b>{{CLIENT, CITY}}</b><span>{{one line from clients.md}}</span></div>
+    <div class="client"><b>{{CLIENT, CITY}}</b><span>{{one line from clients.md}}</span></div>
+    <div class="client"><b>{{CLIENT, CITY}}</b><span>{{one line from clients.md}}</span></div>
+  </div>
+
+  <div class="next">
+    <p><b>Next step:</b> {{a 30-minute call to ...}}</p>
+    <div class="contact"><b>{{SENDER NAME}}</b><br>{{SENDER EMAIL}}<br>{{WEBSITE}}</div>
+  </div>
+</body>
+</html>

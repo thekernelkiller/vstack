@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+.env
+spend.jsonl
+/companies/
+plugins/video/scripts/caption
+plugins/*/evals/results/

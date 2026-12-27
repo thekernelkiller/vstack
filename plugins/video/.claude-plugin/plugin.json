@@ -1,0 +1,18 @@
+{
+  "name": "video",
+  "version": "0.1.0",
+  "description": "Direct, generate, edit and review short AI films. Checks every prompt for known failure causes before you pay for a take.",
+  "author": {
+    "name": "Vivekananda Sai Tammina",
+    "url": "https://github.com/thekernelkiller"
+  },
+  "homepage": "https://github.com/thekernelkiller/vstack",
+  "repository": "https://github.com/thekernelkiller/vstack",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "gemini",
+    "prompting",
+    "evals"
+  ]
+}
